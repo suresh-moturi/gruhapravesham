@@ -10,6 +10,7 @@ An interactive housewarming invitation. Guests tap to light the lamps, the doors
 - `index.html` : language chooser at the site root (also accepts `?lang=te` or `?lang=en`)
 - `template.html` : the master copy of the page. Only needed if you change the design: after editing it, copy it to `te/index.html` and `en/index.html` and replace `__LANG__` with `te` or `en`.
 - `photos/` (optional) : put pictures of the new home here and list them in `config.js`
+- `ganesha.webp` : the Ganesha picture in the doorway and at the top. Replace the file to change it.
 - `music.mp3` : background music, starts when the doors open. Replace the file to change the song, or set `music: ""` in `config.js` to turn it off.
 
 ## Put it on GitHub Pages

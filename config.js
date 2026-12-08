@@ -14,6 +14,10 @@ window.INVITE = {
 
   pageTitle: { te: "గృహప్రవేశ ఆహ్వానము | మోటూరి వారు", en: "Housewarming Invitation | Moturi family" },
 
+  // Ganesha picture shown inside the doorway and at the top of the invitation.
+  // Replace the file to change it, or set "" to remove it.
+  ganeshaImage: "ganesha.webp",
+
   // Opening screen (the closed doors)
   blessing: { te: "॥ ఓం శ్రీ గణేశాయ నమః ॥", en: "॥ Om Sri Ganeshaya Namaha ॥" },
   gateHint: { te: "దీపాలు వెలిగించి, ద్వారం తెరవండి", en: "Touch to light the lamps and open the doors" },
