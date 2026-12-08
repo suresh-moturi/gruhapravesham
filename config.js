@@ -107,7 +107,7 @@ window.INVITE = {
 
   // RSVP: number that receives the WhatsApp message, country code + digits only,
   // e.g. "919876543210". Leave "" and guests choose the contact themselves.
-  rsvpWhatsApp: "",
+  rsvpWhatsApp: "919989595956",
   rsvpHeading: { te: "మీ రాక మాకు ఆనందం", en: "Let us know you are coming" },
 
   // Background music (optional): put an mp3 next to config.js and name it here, e.g. "music.mp3"
