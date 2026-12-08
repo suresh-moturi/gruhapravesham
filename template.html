@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gruhapravesam Invitation</title>
+<meta name="claude:search" content="An interactive Telugu and English housewarming (gruhapravesam) invitation. Guests tap to light two lamps and open a carved wooden door, then scroll through the muhurtham countdown, ceremonies, venue map and directions, and an RSVP that sends on WhatsApp. Cream, maroon and marigold styling like a traditional printed invitation card.">
+<meta name="theme-color" content="#55100f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ramaraja&family=Mandali&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<script>window.LANG="__LANG__";</script>
+<style>
+/* VOICE: warm, devotional, celebratory; a printed Telugu invitation card come alive
+   IDEA: the threshold of the new home; you open its door to enter the invitation
+   PICTURE: carved wooden door under a marigold toran, banana plants, two diyas
+   COLOUR and TYPE: turmeric cream ground, kumkum maroon ink, marigold and mango-leaf accents; Ramaraja + Mandali (te), Marcellus + Cormorant (en)
+   LAYOUT: one centred column of scenes, each revealed on scroll */
+:root{color-scheme:light;--bg:#fbefd5;--paper:#fff8e8;--ink:#3b1610;--maroon:#8e1b1b;--deep:#55100f;--gold:#c48a2a;--soft:#7a4a32;--disp:Ramaraja,Mandali,serif;--body:Mandali,system-ui,sans-serif}
+:root[lang=en]{--disp:Marcellus,Georgia,serif;--body:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(120% 70% at 50% 0%,#fff6e2 0%,var(--bg) 55%,#f6dfb8 100%) fixed;color:var(--ink);font:18px/1.6 var(--body);overflow-x:clip}
+:root[lang=en] body{font-size:19px}
+body.locked{overflow:hidden;height:100vh}
+.d{font-family:var(--disp);font-weight:400}
+button,input,textarea{font:inherit}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="flameG" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff7c2"/><stop offset=".45" stop-color="#ffc93c"/><stop offset="1" stop-color="#f05a12"/></radialGradient>
+    <linearGradient id="brass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2c45a"/><stop offset=".55" stop-color="#c48a2a"/><stop offset="1" stop-color="#7c4f12"/></linearGradient>
+    <linearGradient id="wood" x1="0" x2="1"><stop offset="0" stop-color="#5a2c12"/><stop offset=".5" stop-color="#8a4a22"/><stop offset="1" stop-color="#5a2c12"/></linearGradient>
+  </defs>
+  <symbol id="diya" viewBox="0 0 120 110">
+    <circle class="glow" cx="60" cy="40" r="38" fill="#ffd36b" opacity="0"/>
+    <path class="flame" d="M60 8 C70 26 74 38 60 52 C46 38 50 26 60 8Z" fill="url(#flameG)" opacity="0"/>
+    <rect x="58" y="50" width="4" height="10" rx="2" fill="#3b1a0a"/>
+    <path d="M10 58 Q60 52 110 58 Q102 92 60 94 Q18 92 10 58Z" fill="url(#brass)"/>
+    <path d="M14 60 Q60 66 106 60" stroke="#fff3c4" stroke-width="2" fill="none" opacity=".7"/>
+    <path d="M42 94 L36 106 H84 L78 94Z" fill="#9a6418"/>
+  </symbol>
+  <symbol id="orn" viewBox="0 0 240 30">
+    <path d="M6 15H92M148 15H234" stroke="#8e1b1b" stroke-width="1.4"/>
+    <path d="M92 15c8-12 20-12 22-2 2 8-8 10-10 4M148 15c-8-12-20-12-22-2-2 8 8 10 10 4" stroke="#8e1b1b" stroke-width="1.6" fill="none"/>
+    <path d="M120 3l7 12-7 12-7-12z" fill="#c48a2a"/><circle cx="6" cy="15" r="2.5" fill="#c48a2a"/><circle cx="234" cy="15" r="2.5" fill="#c48a2a"/>
+  </symbol>
+  <symbol id="kalash" viewBox="0 0 64 64"><path d="M22 20c-4-8 6-14 10-16 4 2 14 8 10 16z" fill="#7a5a1a"/><path d="M14 20c6-4 30-4 36 0-6 4-30 4-36 0z" fill="#2f7a3b"/><path d="M20 24h24c8 6 10 18 4 26-4 6-28 6-32 0-6-8-4-20 4-26z" fill="url(#brass)"/><path d="M27 36h10M32 31v10M27 31v5h5M37 41v-5h-5" stroke="#8e1b1b" stroke-width="2" fill="none"/></symbol>
+  <symbol id="lamp" viewBox="0 0 64 64"><path d="M32 4c6 9 7 15 0 21-7-6-6-12 0-21z" fill="url(#flameG)"/><path d="M8 30q24-4 48 0-4 16-24 17-20-1-24-17z" fill="url(#brass)"/><path d="M28 47h8l3 9H25z" fill="#9a6418"/><rect x="18" y="56" width="28" height="4" rx="2" fill="#7c4f12"/></symbol>
+  <symbol id="leaf" viewBox="0 0 64 64"><path d="M6 44C14 18 40 8 58 12 54 34 34 54 6 44z" fill="#2f7a3b"/><path d="M8 43C24 32 38 24 56 13" stroke="#bfe3a6" stroke-width="2" fill="none"/><circle cx="26" cy="38" r="5" fill="#fff"/><circle cx="36" cy="30" r="4" fill="#f39a17"/></symbol>
+</svg>
+
+<style>
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:radial-gradient(90% 60% at 50% 40%,#3a0c0b,#1a0505 75%);transition:opacity 1.1s ease,visibility 1.1s;cursor:pointer;padding:16px;perspective:1400px}
+#gate.gone{opacity:0;visibility:hidden}
+.g-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;width:min(420px,92vw)}
+.g-bless{color:#f6d488;font-size:clamp(17px,4.6vw,22px);text-align:center;margin:0}
+.door{position:relative;width:min(280px,64vw);aspect-ratio:3/4.3;margin-top:clamp(40px,12vw,60px)}
+.door .arch{position:absolute;left:-9%;width:118%;top:-17%;height:24%;z-index:3}
+.door .jamb{position:absolute;inset:0;border:clamp(12px,3.4vw,18px) solid #6b3517;border-top-width:0;box-shadow:inset 0 0 0 3px #c48a2a,0 18px 50px #000a;background:radial-gradient(70% 60% at 50% 55%,#fff6d8,#ffd77a 55%,#e8962c)}
+.leaves{position:absolute;inset:0;display:flex;transform-style:preserve-3d}
+.leaf{flex:1;position:relative;background:linear-gradient(90deg,#5c2b11,#8b4a22 50%,#5c2b11);transition:transform 1.6s cubic-bezier(.6,.05,.25,1);box-shadow:inset 0 0 0 2px #3a1707}
+.leaf.l{transform-origin:left center;border-right:1px solid #2a0f04}.leaf.r{transform-origin:right center}
+.leaf::before{content:"";position:absolute;inset:9% 14%;border:3px solid #c48a2a;border-radius:44% 44% 6px 6px/22% 22% 6px 6px;box-shadow:inset 0 0 0 6px #6b3517,inset 0 0 0 8px #c48a2a,inset 0 40px 60px #0004}
+.leaf::after{content:"";position:absolute;top:52%;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe9a0,#c48a2a 60%,#6b4410);box-shadow:0 0 0 3px #7c4f12}
+.leaf.l::after{right:8px}.leaf.r::after{left:8px}
+#gate.open .leaf.l{transform:rotateY(-105deg)}#gate.open .leaf.r{transform:rotateY(105deg)}
+.toran{position:absolute;left:-5%;width:110%;top:-2%;height:34%;z-index:4;pointer-events:none}
+.banana{position:absolute;bottom:-4%;width:34%;z-index:4;pointer-events:none}.banana.l{left:-27%}.banana.r{right:-27%;transform:scaleX(-1)}
+.g-lamps{display:flex;align-items:center;justify-content:space-between;width:100%;gap:10px}
+.g-lamps svg{width:clamp(70px,20vw,92px);height:auto;flex:none}
+.g-lamps .flame{transition:opacity .6s}.g-lamps .glow{transition:opacity .8s}
+#gate.lit .flame{opacity:1;animation:flick 1.4s ease-in-out infinite alternate;transform-origin:60px 52px}
+#gate.lit .glow{opacity:.35}
+@keyframes flick{0%{transform:scale(1,1)}50%{transform:scale(.92,1.08) skewX(2deg)}100%{transform:scale(1.04,.96) skewX(-2deg)}}
+.g-hint{color:#ffd77a;text-align:center;font-size:18px;line-height:1.35;flex:1}
+.tapring{width:54px;height:54px;border-radius:50%;border:2px solid #ffd77a;margin:8px auto 0;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{transform:scale(.7);opacity:1}100%{transform:scale(1.5);opacity:0}}
+#gate.lit .tapring{visibility:hidden}
+.langsw{position:fixed;top:12px;right:12px;z-index:55;display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;background:#fff8e8;color:var(--maroon);border:1.5px solid var(--gold);text-decoration:none;font:16px/1 Mandali,Marcellus,sans-serif;box-shadow:0 4px 14px #0003}
+.langsw:focus-visible{outline:3px solid #f39a17}
+</style>
+<a class="langsw" id="langsw" href="#"></a>
+<div id="gate" role="button" tabindex="0" aria-label="Open the invitation">
+  <div class="g-wrap">
+    <p class="g-bless d" data-t="blessing"></p>
+    <div class="door">
+      <svg class="arch" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V52Q20 50 30 34Q60 30 80 16Q115 0 150 0Q185 0 220 16Q240 30 270 34Q280 50 300 52V70Z" fill="url(#wood)"/><path d="M28 58Q60 40 150 14Q240 40 272 58" stroke="#c48a2a" stroke-width="3" fill="none"/><circle cx="150" cy="30" r="9" fill="url(#brass)"/><path d="M118 44h64" stroke="#c48a2a" stroke-width="2"/></svg>
+      <div class="jamb"><div class="leaves"><div class="leaf l"></div><div class="leaf r"></div></div></div>
+      <svg class="toran" id="toran" viewBox="-6 0 332 110" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <svg class="banana l" viewBox="0 0 100 220" aria-hidden="true"><g id="ban"><path d="M48 220V90" stroke="#5c8a2e" stroke-width="8"/><path d="M50 120C20 100 2 60 8 20 30 40 46 80 50 120Z" fill="#3d8a3a"/><path d="M50 100C70 70 96 50 98 10 70 26 54 62 50 100Z" fill="#2f7a3b"/><path d="M50 140C30 130 6 120 0 96 26 98 44 116 50 140Z" fill="#4f9a40"/><path d="M50 90C46 60 52 30 64 0 70 30 62 64 50 90Z" fill="#5aa847"/></g></svg>
+      <svg class="banana r" viewBox="0 0 100 220" aria-hidden="true"><use href="#ban"/></svg>
+    </div>
+    <div class="g-lamps">
+      <svg viewBox="0 0 120 110" aria-hidden="true"></svg>
+      <div class="g-hint d"><span data-t="gateHint"></span><div class="tapring"></div></div>
+      <svg viewBox="0 0 120 110" aria-hidden="true"></svg>
+    </div>
+  </div>
+</div>
+
+<style>
+main{max-width:640px;margin:0 auto;padding:0 18px 40px;position:relative}
+.mandala{position:fixed;left:50%;top:50%;width:min(140vw,1100px);aspect-ratio:1;transform:translate(-50%,-50%);opacity:.12;z-index:-1;animation:spin 180s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.scene{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:56px 0}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+.orn{width:min(240px,70vw);height:30px;display:block;margin:14px auto}
+h2{margin:0;color:var(--maroon);font-size:clamp(30px,8vw,42px);line-height:1.15;text-wrap:balance;text-shadow:0 1px 0 #fff,0 2px 6px #c48a2a55}
+.lamp-top{width:96px;height:96px;display:block;margin:0 auto 6px}
+.small{font-size:22px;color:var(--maroon);margin:0}
+:root[lang=en] .small{font-size:21px;font-style:italic;font-family:"Cormorant Garamond",serif}
+h1{font-size:clamp(46px,13vw,78px);line-height:1.05;color:var(--maroon);margin:4px 0 0;text-wrap:balance;text-shadow:0 2px 0 #fff,0 4px 14px #c48a2a66}
+.tag{max-width:28em;margin:10px auto 0;color:var(--ink);font-size:20px}
+:root[lang=en] .tag{font-style:italic;color:var(--soft)}
+.scrollhint{margin-top:34px;color:var(--soft);font-size:15px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+.card{background:var(--paper);border:1px solid #e7c98f;border-radius:18px;padding:clamp(22px,5vw,36px);box-shadow:0 1px 0 #fff inset,0 14px 40px #8e1b1b14;width:100%;position:relative}
+.card::before{content:"";position:absolute;inset:7px;border:1px solid #e9cf9c;border-radius:13px;pointer-events:none}
+.ptext{font-size:22px;line-height:1.75;margin:0;text-wrap:pretty}
+:root[lang=en] .ptext{font-size:23px;line-height:1.55}
+.hosts-l{margin-top:24px;color:var(--maroon);font-size:21px}
+.hosts p{font-size:24px;color:var(--deep);margin:6px 0 0;line-height:1.35}
+#count{display:flex;justify-content:center;gap:clamp(8px,3vw,16px);margin-top:26px;flex-wrap:wrap}
+#count .lbl{width:100%;color:var(--maroon);font-size:16px}
+#count .u{background:var(--maroon);color:#ffe7a8;border-radius:12px;padding:10px 0 8px;width:clamp(64px,18vw,82px);box-shadow:inset 0 0 0 2px #c48a2a,0 8px 18px #55100f33}
+#count b{display:block;font:400 clamp(26px,7vw,34px)/1 Marcellus,serif;font-variant-numeric:tabular-nums}
+#count small{font-size:13px;font-family:Mandali,Marcellus,sans-serif}
+.done{color:var(--maroon);font-size:19px}
+</style>
+<main>
+  <svg class="mandala" id="mandala" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+
+  <section class="scene" id="top">
+    <div class="reveal">
+      <svg class="lamp-top" viewBox="0 0 64 64" aria-hidden="true"><use href="#lamp"/></svg>
+      <p class="d small" data-t="blessing"></p>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="d small" data-t="titleSmall"></p>
+      <h1 class="d" data-t="title"></h1>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="tag" data-t="tagline"></p>
+      <div id="count"></div>
+      <div class="scrollhint" data-ui="scrollDown"></div>
+    </div>
+  </section>
+
+  <section class="scene">
+    <div class="card reveal">
+      <h2 class="d" data-t="inviteHeading"></h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="ptext" data-t="inviteText"></p>
+      <div class="hosts-l d" data-t="hostsLabel"></div>
+      <div class="hosts d" id="hosts"></div>
+    </div>
+  </section>
+
+<style>
+.evdate{color:var(--deep);font-size:22px;margin:0 0 18px}
+.events{display:grid;gap:22px;width:100%}
+.ev{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;text-align:left;align-items:start}
+.ev>svg{width:64px;height:64px;background:#fff1cf;border-radius:50%;padding:8px;box-shadow:inset 0 0 0 2px #e7c98f}
+.ev h3{margin:0;color:var(--maroon);font-size:24px;line-height:1.25}
+.ev .when{margin:4px 0 0;color:var(--deep);font-size:20px}
+.ev .det{color:var(--ink);font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--maroon);color:var(--maroon);background:#fff8e8;text-decoration:none;font:16px/1.2 Mandali,Marcellus,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--maroon);color:#ffe7a8;outline:none}
+.btn.solid{background:var(--maroon);color:#ffe7a8}
+.btn.solid:hover{background:var(--deep)}
+.btn:focus-visible{box-shadow:0 0 0 3px #f39a17}
+</style>
+  <section class="scene">
+    <div class="card reveal">
+      <h2 class="d" data-t="eventsHeading"></h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="evdate d" data-t="eventsDate"></p>
+      <div class="events" id="events"></div>
+      <div class="btns" style="justify-content:center;margin-top:24px"><a class="btn" id="icsAll" download="gruhapravesam.ics" data-ui="saveAll"></a></div>
+    </div>
+  </section>
+
+<style>
+.venue-name{font-size:30px;color:var(--deep);margin:0;line-height:1.3}
+.addr{color:var(--soft);margin:6px 0 0;font-size:19px}
+.travel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin-top:14px;text-align:left}
+.travel a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-radius:12px;background:#fff1cf;color:var(--maroon);text-decoration:none;border:1px solid #e7c98f;min-height:48px;font-size:17px}
+.travel a:hover,.travel a:focus-visible{border-color:var(--maroon);outline:none}
+.h3s{margin:28px 0 0;color:var(--maroon);font-size:23px}
+</style>
+  <section class="scene">
+    <div class="card reveal">
+      <h2 class="d" data-t="venueHeading"></h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="venue-name d" data-t="venueName"></p>
+      <p class="addr" data-t="flat"></p>
+      <p class="addr" data-t="venueAddress"></p>
+      <div class="btns" style="justify-content:center;margin-top:18px"><a class="btn solid" id="mapBtn" target="_blank" rel="noopener" data-ui="openMap"></a></div>
+      <h3 class="h3s d" data-t="travelHeading"></h3>
+      <div class="travel" id="travel"></div>
+    </div>
+  </section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,45%),1fr));gap:10px}
+.gal button{padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:1;cursor:pointer;box-shadow:0 0 0 2px #e7c98f}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal button:hover img{transform:scale(1.06)}
+#lb{position:fixed;inset:0;z-index:60;background:#1a0505ee;display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:12px;color:#ffe7a8}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:72vh;border-radius:10px;box-shadow:0 0 0 3px #c48a2a}
+#lb .row{display:flex;gap:10px;align-items:center}
+#lb .btn{background:transparent;color:#ffe7a8;border-color:#ffe7a8}
+</style>
+  <section class="scene" id="gallerySec" hidden>
+    <div class="card reveal">
+      <h2 class="d" data-t="galleryHeading"></h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+  <div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><img id="lbImg" alt=""><div id="lbCap"></div><div class="row"><button class="btn" id="lbPrev" aria-label="Previous">‹</button><span id="lbNum"></span><button class="btn" id="lbNext" aria-label="Next">›</button></div><button class="btn" id="lbClose" data-ui="close"></button></div>
+
+<style>
+form{display:grid;gap:14px;text-align:left}
+label{display:grid;gap:6px;color:var(--maroon);font-size:16px}
+input[type=text],input[type=tel],textarea{width:100%;font:16px/1.4 Mandali,system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid #e1c58c;background:#fffdf6;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--maroon);box-shadow:0 0 0 3px #f39a1744}
+.lab{color:var(--maroon);font-size:16px;margin-bottom:6px}
+.step{display:flex;align-items:center;gap:12px}
+.step button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--maroon);background:#fff8e8;color:var(--maroon);font-size:22px;cursor:pointer}
+.step output{font:28px Marcellus,serif;min-width:2ch;text-align:center;color:var(--deep)}
+.checks{display:grid;gap:8px}
+.checks label{display:flex;gap:10px;align-items:center;color:var(--ink);font-size:17px;min-height:44px;padding:4px 12px;border-radius:10px;background:#fff1cf;cursor:pointer}
+.checks input{width:20px;height:20px;flex:none;accent-color:var(--maroon)}
+.att{display:flex;gap:8px;flex-wrap:wrap}
+.att label{flex:1 1 140px;display:flex;justify-content:center;align-items:center;text-align:center;min-height:44px;padding:6px 10px;border:1.5px solid #e1c58c;border-radius:999px;cursor:pointer;color:var(--ink);background:#fffdf6;font-size:16px;position:relative}
+.att input{position:absolute;opacity:0}
+.att label:has(input:checked){background:var(--maroon);color:#ffe7a8;border-color:var(--maroon)}
+.att label:has(input:focus-visible){box-shadow:0 0 0 3px #f39a17}
+.note{font-size:14px;color:var(--soft);text-align:center;margin:0}
+.end .hosts p{font-size:clamp(24px,6.5vw,32px);color:var(--maroon)}
+.petal{position:fixed;top:-30px;z-index:70;pointer-events:none;width:14px;height:12px;border-radius:60% 40% 60% 40%;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+#music{position:fixed;right:14px;bottom:max(14px,env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--maroon);color:#ffe7a8;font-size:20px;cursor:pointer;box-shadow:0 0 0 2px #c48a2a,0 8px 18px #0003;display:none}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:10px 0 30px}
+</style>
+  <section class="scene" id="rsvp">
+    <div class="card reveal">
+      <h2 class="d" data-t="rsvpHeading"></h2>
+      <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+      <form id="form" novalidate>
+        <div class="att" role="radiogroup">
+          <label><input type="radio" name="att" value="yes" checked><span data-ui="attendYes"></span></label>
+          <label><input type="radio" name="att" value="no"><span data-ui="attendNo"></span></label>
+        </div>
+        <label><span data-ui="name"></span><input type="text" id="fName" autocomplete="name" required></label>
+        <label><span data-ui="phone"></span><input type="tel" id="fPhone" autocomplete="tel"></label>
+        <div id="ifYes" style="display:grid;gap:14px">
+          <div><div class="lab" data-ui="guests"></div>
+            <div class="step"><button type="button" id="minus" aria-label="−">−</button><output id="n">2</output><button type="button" id="plus" aria-label="+">+</button></div></div>
+          <div><div class="lab" data-ui="joinFor"></div><div class="checks" id="checks"></div></div>
+        </div>
+        <label><span data-ui="message"></span><textarea id="fMsg" rows="3"></textarea></label>
+        <div class="btns" style="justify-content:center"><a class="btn solid" id="send" target="_blank" rel="noopener" data-ui="send"></a><button type="button" class="btn" id="copy" data-ui="copy"></button></div>
+        <p class="note" id="fNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="scene end">
+    <div class="reveal">
+      <button class="btn solid d" id="shower" style="font-size:21px;padding:14px 30px" data-t="showerButton"></button>
+      <svg class="orn" style="margin-top:34px" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="d" style="font-size:22px;color:var(--soft);margin:0" data-t="signoff"></p>
+      <div class="hosts d" id="hosts2"></div>
+    </div>
+  </section>
+</main>
+<button id="music" aria-label="Music">♪</button>
+<audio id="aud" loop preload="none"></audio>
+<footer data-ui="footer"></footer>
+
+<script src="../config.js"></script>
+<script>
+{
+const C = window.INVITE || {};
+const q = new URLSearchParams(location.search).get('lang');
+const LANG = (q==='en'||q==='te') ? q : (/\/en(\/|$)/.test(location.pathname) ? 'en' : (window.LANG==='en'?'en':'te'));
+document.documentElement.lang = LANG;
+const $ = s => document.querySelector(s);
+const tx = v => v==null ? '' : (typeof v==='string' ? v : (v[LANG] ?? ''));
+const T = k => tx(C[k]);
+const U = k => tx((C.ui||{})[k]);
+const el = (t,c,txt) => {const e=document.createElement(t); if(c) e.className=c; if(txt!=null) e.textContent=txt; return e;};
+document.title = T('pageTitle') || document.title;
+
+// fill text; hide anything empty
+document.querySelectorAll('[data-t]').forEach(n=>{ const v=T(n.dataset.t); if(v) n.textContent=v; else n.hidden=true; });
+document.querySelectorAll('[data-ui]').forEach(n=>{ const v=U(n.dataset.ui); if(v) n.textContent=v; });
+
+// language switch keeps the same folder structure: /te/ <-> /en/
+const other = LANG==='te'?'en':'te', sw=$('#langsw');
+sw.textContent = U('otherLang') || other.toUpperCase();
+sw.href = q ? ('?lang='+other) : ('../'+other+'/');
+sw.setAttribute('hreflang', other);
+
+// hosts (invitation card and sign-off)
+['#hosts','#hosts2'].forEach(id=>(C.hosts||[]).forEach(h=>{ const v=tx(h); if(v) $(id).appendChild(el('p','',v)); }));
+
+// mandala
+let m=''; for(let ring=0;ring<4;ring++){ const k=[12,16,24,32][ring], r=[22,42,62,84][ring];
+  for(let i=0;i<k;i++) m+=`<ellipse cx="0" cy="${-r}" rx="${4+ring*1.5}" ry="${9+ring*3}" transform="rotate(${360/k*i})" fill="none" stroke="#a3501a" stroke-width=".8"/>`; }
+$('#mandala').innerHTML = m+'<circle r="14" fill="none" stroke="#a3501a"/><circle r="96" fill="none" stroke="#a3501a" stroke-dasharray="2 3"/>';
+
+// toran: marigold strands and mango leaves
+let t=''; const cols=['#f39a17','#ffc21a','#f07a12'];
+for(let s=0;s<4;s++){ const x0=s*80; for(let i=0;i<=16;i++){ const u=i/16; t+=`<circle cx="${(x0+80*u).toFixed(1)}" cy="${(10+Math.sin(Math.PI*u)*30).toFixed(1)}" r="5.2" fill="${cols[i%3]}"/>`; } }
+for(let i=0;i<=4;i++) for(let j=0;j<10;j++) t+=`<circle cx="${i*80}" cy="${12+j*9}" r="4.6" fill="${cols[j%3]}"/>`;
+for(let i=0;i<9;i++){ const x=20+i*35; t+=`<path d="M${x} 6 q8 14 0 30 q-8-16 0-30z" fill="#2f7a3b" stroke="#1d5a28" stroke-width=".6"/>`; }
+$('#toran').innerHTML = t+'<rect x="0" y="0" width="320" height="7" rx="3" fill="#c48a2a"/>';
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+
+// petals
+const pcols=['#f39a17','#ffc21a','#f07a12','#e8442c','#ffffff','#c2185b'];
+function petals(n){ for(let i=0;i<n;i++){ const p=el('span','petal'); p.style.left=Math.random()*100+'vw'; p.style.background=pcols[i%pcols.length];
+  p.style.setProperty('--dx',(Math.random()*120-60)+'px'); p.style.setProperty('--r',(Math.random()*720)+'deg');
+  p.style.animationDuration=(3+Math.random()*3)+'s'; p.style.animationDelay=(Math.random()*1.2)+'s';
+  p.addEventListener('animationend',()=>p.remove()); document.body.appendChild(p);} }
+$('#shower').addEventListener('click',()=>petals(70));
+
+// music
+const aud=$('#aud'), mb=$('#music');
+if(C.music){ aud.src='../'+C.music; mb.addEventListener('click',()=>{ if(aud.paused){ aud.play().catch(()=>{}); mb.textContent='♪'; } else { aud.pause(); mb.textContent='✕'; } }); }
+
+// pause music when the guest switches away, resume when they return
+let wasPlaying=false;
+document.addEventListener('visibilitychange',()=>{ if(!C.music) return; if(document.hidden){ wasPlaying=!aud.paused; aud.pause(); } else if(wasPlaying){ aud.play().catch(()=>{}); } });
+
+// gate
+document.querySelectorAll('.g-lamps svg').forEach(sv=>sv.innerHTML=$('#diya').innerHTML);
+const gate=$('#gate'); let opened=false;
+function openGate(){ if(opened) return; opened=true; gate.classList.add('lit');
+  if(C.music){ aud.play().catch(()=>{ mb.textContent='✕'; }).finally(()=>{ mb.style.display='block'; }); }
+  setTimeout(()=>gate.classList.add('open'),900);
+  setTimeout(()=>{ gate.classList.add('gone'); document.body.classList.remove('locked'); petals(50); },2500); }
+gate.addEventListener('click',openGate);
+gate.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openGate(); } });
+
+// countdown
+const evs=C.events||[]; const target=evs[0]?new Date(evs[0].start):null; const cd=$('#count'); const units=(C.ui&&C.ui.units&&C.ui.units[LANG])||['d','h','m','s'];
+function tick(){ if(!target) return true; const d=target-Date.now(); cd.innerHTML='';
+  if(d<=0){ cd.appendChild(el('p','done d',T('countdownDone'))); return true; }
+  const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+  cd.appendChild(el('div','lbl d',T('countdownLabel')));
+  v.forEach((x,i)=>{ const u=el('div','u'); u.appendChild(el('b','',String(x).padStart(2,'0'))); u.appendChild(el('small','',units[i])); cd.appendChild(u); }); }
+if(!tick()){ const iv=setInterval(()=>{ if(tick()) clearInterval(iv); },1000); }
+
+// calendar
+const venueTxt=[tx(C.flat),tx(C.venueName),tx(C.venueAddress)].filter(Boolean).join(', ');
+const z=d=>new Date(d).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+const evTitle=e=>tx(e.name)+' | '+(T('title')||'');
+const gcal=e=>'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(evTitle(e))+'&dates='+z(e.start)+'/'+z(e.end)+'&location='+encodeURIComponent(venueTxt)+'&details='+encodeURIComponent([tx(e.detail),C.mapLink].filter(Boolean).join('\n'));
+const esc=s=>String(s).replace(/([,;\\])/g,'\\$1');
+$('#icsAll').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//invite//EN',...evs.flatMap(e=>['BEGIN:VEVENT','UID:'+e.id+'@gruhapravesam','DTSTAMP:'+z(Date.now()),'DTSTART:'+z(e.start),'DTEND:'+z(e.end),'SUMMARY:'+esc(evTitle(e)),'LOCATION:'+esc(venueTxt),'END:VEVENT']),'END:VCALENDAR'].join('\r\n'));
+
+// events
+const ns='http://www.w3.org/2000/svg';
+evs.forEach(e=>{ const r=el('div','ev'); const s=document.createElementNS(ns,'svg'); s.setAttribute('viewBox','0 0 64 64'); const u=document.createElementNS(ns,'use'); u.setAttribute('href','#'+(e.icon||'kalash')); s.appendChild(u); r.appendChild(s);
+  const b=el('div'); b.appendChild(el('h3','d',tx(e.name))); if(tx(e.time)) b.appendChild(el('div','when',tx(e.time))); if(tx(e.detail)) b.appendChild(el('div','det',tx(e.detail)));
+  const bt=el('div','btns'); const a=el('a','btn',U('addCal')); a.href=gcal(e); a.target='_blank'; a.rel='noopener'; bt.appendChild(a); b.appendChild(bt); r.appendChild(b); $('#events').appendChild(r); });
+
+// map and directions
+const mq=encodeURIComponent(C.mapQuery||venueTxt);
+$('#mapBtn').href=C.mapLink||('https://www.google.com/maps/search/?api=1&query='+mq);
+(C.travel||[]).forEach(tr=>{ const a=el('a'); a.target='_blank'; a.rel='noopener'; a.href='https://www.google.com/maps/dir/?api=1&destination='+mq+(tr.from?'&origin='+encodeURIComponent(tr.from):'');
+  a.appendChild(el('span','',tx(tr))); a.appendChild(el('span','','→')); $('#travel').appendChild(a); });
+
+// gallery and lightbox
+const G=C.gallery||[]; let gi=0; const src=p=>/^(https?:|\/)/.test(p)?p:'../'+p;
+if(G.length){ $('#gallerySec').hidden=false; G.forEach((g,i)=>{ const b=el('button'); b.type='button'; const im=el('img'); im.src=src(g.src); im.alt=tx(g); im.loading='lazy'; b.appendChild(im); b.addEventListener('click',()=>show(i)); $('#gal').appendChild(b); }); }
+function show(i){ gi=(i+G.length)%G.length; const g=G[gi]; $('#lbImg').src=src(g.src); $('#lbImg').alt=tx(g); $('#lbCap').textContent=tx(g); $('#lbNum').textContent=(gi+1)+U('photoOf')+G.length; $('#lb').classList.add('on'); }
+$('#lbPrev').onclick=()=>show(gi-1); $('#lbNext').onclick=()=>show(gi+1); $('#lbClose').onclick=()=>$('#lb').classList.remove('on');
+document.addEventListener('keydown',e=>{ if(!$('#lb').classList.contains('on')) return; if(e.key==='Escape') $('#lb').classList.remove('on'); if(e.key==='ArrowLeft') show(gi-1); if(e.key==='ArrowRight') show(gi+1); });
+
+// RSVP
+let n=2; const out=$('#n'), send=$('#send'), note=$('#fNote');
+$('#minus').onclick=()=>{ n=Math.max(1,n-1); out.textContent=n; upd(); }; $('#plus').onclick=()=>{ n=Math.min(30,n+1); out.textContent=n; upd(); };
+evs.forEach(e=>{ const l=el('label'); const c=el('input'); c.type='checkbox'; c.checked=true; c.value=tx(e.name); l.appendChild(c); l.appendChild(el('span','',tx(e.name)+(tx(e.time)?' ('+tx(e.time)+')':''))); $('#checks').appendChild(l); });
+const yes=()=>document.querySelector('input[name=att]:checked').value==='yes';
+function msg(){ const L=[U('msgTitle'),U('msgName')+': '+$('#fName').value.trim()];
+  if($('#fPhone').value.trim()) L.push(U('msgPhone')+': '+$('#fPhone').value.trim());
+  if(yes()){ L.push(U('msgYes')+' '+n); const ch=[...document.querySelectorAll('#checks input:checked')].map(c=>c.value); if(ch.length) L.push(U('msgJoin')+': '+ch.join(', ')); }
+  else L.push(U('msgNo'));
+  if($('#fMsg').value.trim()) L.push(U('msgMsg')+': '+$('#fMsg').value.trim()); return L.join('\n'); }
+function upd(){ const ok=$('#fName').value.trim().length>0; $('#ifYes').style.display=yes()?'grid':'none';
+  send.href=ok?('https://wa.me/'+(C.rsvpWhatsApp||'')+'?text='+encodeURIComponent(msg())):'#rsvp'; send.style.opacity=ok?1:.55; note.textContent=ok?U('ready'):U('needName'); }
+$('#form').addEventListener('input',upd); $('#form').addEventListener('submit',e=>e.preventDefault());
+send.addEventListener('click',e=>{ if(!$('#fName').value.trim()){ e.preventDefault(); $('#fName').focus(); } else petals(30); });
+$('#copy').onclick=()=>{ navigator.clipboard.writeText(msg()).then(()=>note.textContent=U('copied')).catch(()=>note.textContent=U('copyFail')); };
+upd();
+}
+</script>
+</body>
+</html>

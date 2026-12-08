@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gruhapravesam Invitation</title>
+<meta name="claude:search" content="Language chooser for a housewarming (gruhapravesam) invitation. Visitors pick Telugu or English and are taken to that version of the invitation. Deep maroon ground with marigold accents.">
+<meta name="theme-color" content="#55100f">
+<link href="https://fonts.googleapis.com/css2?family=Ramaraja&family=Mandali&family=Marcellus&display=swap" rel="stylesheet">
+<script>
+  // ?lang=en or ?lang=te jumps straight to that version
+  (function(){var l=new URLSearchParams(location.search).get('lang');if(l==='en'||l==='te')location.replace(l+'/');})();
+</script>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(90% 60% at 50% 40%,#3a0c0b,#1a0505 75%);color:#ffd77a;font-family:Mandali,sans-serif;text-align:center}
+h1{font:400 clamp(34px,9vw,52px)/1.15 Ramaraja,serif;margin:0;color:#ffd77a}
+p{font:18px Marcellus,serif;color:#f6d488;margin:8px 0 30px}
+.row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+a{display:inline-flex;align-items:center;justify-content:center;min-width:150px;min-height:56px;padding:12px 26px;border-radius:999px;border:2px solid #c48a2a;color:#55100f;background:#ffe7a8;text-decoration:none;font-size:22px;transition:transform .2s}
+a:hover,a:focus-visible{transform:translateY(-2px);outline:3px solid #f39a17}
+.te{font-family:Ramaraja,Mandali,serif}.en{font-family:Marcellus,serif}
+.diya{width:90px;height:90px;margin:0 auto 10px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <svg class="diya" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="f" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff7c2"/><stop offset=".45" stop-color="#ffc93c"/><stop offset="1" stop-color="#f05a12"/></radialGradient><linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2c45a"/><stop offset="1" stop-color="#7c4f12"/></linearGradient></defs><circle cx="32" cy="18" r="16" fill="#ffd36b" opacity=".25"/><path d="M32 4c6 9 7 15 0 21-7-6-6-12 0-21z" fill="url(#f)"/><path d="M8 30q24-4 48 0-4 16-24 17-20-1-24-17z" fill="url(#b)"/><path d="M28 47h8l3 9H25z" fill="#9a6418"/></svg>
+  <h1>గృహప్రవేశ ఆహ్వానము</h1>
+  <p>Housewarming Invitation</p>
+  <div class="row">
+    <a class="te" href="te/" hreflang="te" lang="te">తెలుగు</a>
+    <a class="en" href="en/" hreflang="en" lang="en">English</a>
+  </div>
+</main>
+</body>
+</html>
